@@ -1,8 +1,19 @@
 import logging
 import os
 from logging.handlers import RotatingFileHandler
-from from_root import from_root
 from datetime import datetime
+
+
+def from_root(*paths: str) -> str:
+    """Return absolute path to project root or to a child path under it.
+
+    The project root is assumed to be two levels up from this file
+    (i.e. the workspace root that contains `src`).
+    """
+    root = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
+    if paths:
+        return os.path.join(root, *paths)
+    return root
 
 # Constants for log configuration
 LOG_DIR = 'logs'
