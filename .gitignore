@@ -231,3 +231,49 @@ __marimo__/
 
 vehicle
 
+
+
+#extra files added
+
+# MLflow / experiment tracking
+mlruns/
+
+# Logs
+logs/
+*.log
+
+# Artifacts / models
+artifact/
+saved_models/
+models/
+
+# DS Store / Windows
+.DS_Store
+Thumbs.db
+
+# VSCode / IDE
+.vscode/
+.idea/
+
+# Environment variables
+.env.*
+
+# Docker
+*.tar
+
+# Temporary files
+tmp/
+temp/
+
+# Kaggle/API credentials
+kaggle.json
+
+# AWS local credentials (extra safety)
+.aws/
+
+# Jupyter generated files
+*.ipynb_checkpoints
+
+# Python cache
+.pytest_cache/
+.mypy_cache/
