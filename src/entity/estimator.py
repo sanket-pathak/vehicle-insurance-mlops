@@ -40,7 +40,12 @@ class MyModel:
             # Step 2: Perform prediction using the trained model
             logging.info("Using the trained model to get predictions")
             predictions = self.trained_model_object.predict(transformed_feature)
-
+            
+            print(dataframe.columns)
+            print(dataframe.head())
+            
+            
+            print(predictions)
             return predictions
 
         except Exception as e:

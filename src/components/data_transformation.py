@@ -96,11 +96,12 @@ class DataTransformation:
         return df
 
     def _drop_id_column(self, df):
-        """Drop the 'id' column if it exists."""
-        logging.info("Dropping 'id' column")
-        drop_col = self._schema_config['drop_columns']
-        if drop_col in df.columns:
-            df = df.drop(drop_col, axis=1)
+        """Drop ID columns if they exist."""
+        logging.info("Dropping ID columns if present")
+        drop_col = self._schema_config.get('drop_columns')
+        for col in [drop_col, 'id', '_id']:
+            if col and col in df.columns:
+                df = df.drop(col, axis=1)
         return df
 
     def initiate_data_transformation(self) -> DataTransformationArtifact:

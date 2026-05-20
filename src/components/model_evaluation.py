@@ -75,10 +75,11 @@ class ModelEvaluation:
         return df
     
     def _drop_id_column(self, df):
-        """Drop the 'id' column if it exists."""
-        logging.info("Dropping 'id' column")
-        if "_id" in df.columns:
-            df = df.drop("_id", axis=1)
+        """Drop ID columns if they exist."""
+        logging.info("Dropping ID columns if present")
+        for col in ['id', '_id']:
+            if col in df.columns:
+                df = df.drop(col, axis=1)
         return df
 
     def evaluate_model(self) -> EvaluateModelResponse:
