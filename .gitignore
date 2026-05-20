@@ -1,3 +1,15 @@
+artifact/
+*.pkl
+*.npy
+.env
+venv/
+__pycache__/
+
+vehicle/
+
+
+
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
