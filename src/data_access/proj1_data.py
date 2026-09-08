@@ -7,7 +7,6 @@ from src.constants import DATABASE_NAME
 from src.exception import MyException
 from src.logger import logging
 
-
 class Proj1Data:
     def __init__(self, database_name: str = DATABASE_NAME) -> None:
         try:

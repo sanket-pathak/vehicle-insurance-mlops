@@ -2,16 +2,11 @@ import boto3
 import os
 from src.constants import AWS_SECRET_ACCESS_KEY_ENV_KEY, AWS_ACCESS_KEY_ID_ENV_KEY, REGION_NAME
 
-
 class S3Client:
 
     s3_client=None
     s3_resource = None
     def __init__(self, region_name=REGION_NAME):
-        """ 
-        This Class gets aws credentials from env_variable and creates an connection with s3 bucket 
-        and raise exception when environment variable is not set
-        """
 
         if S3Client.s3_resource==None or S3Client.s3_client==None:
             __access_key_id = os.getenv(AWS_ACCESS_KEY_ID_ENV_KEY, )

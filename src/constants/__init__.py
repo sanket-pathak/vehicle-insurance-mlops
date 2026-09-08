@@ -1,7 +1,6 @@
 import os
 from datetime import date
 
-# For MongoDB connection
 DATABASE_NAME = "Proj1"
 COLLECTION_NAME = "Proj1-Data"
 MONGODB_URL_KEY = "MONGO_URL"
@@ -20,11 +19,9 @@ TRAIN_FILE_NAME: str = "train.csv"
 TEST_FILE_NAME: str = "test.csv"
 SCHEMA_FILE_PATH = os.path.join("config", "schema.yaml")
 
-
 AWS_ACCESS_KEY_ID_ENV_KEY = "AWS_ACCESS_KEY_ID"
 AWS_SECRET_ACCESS_KEY_ENV_KEY = "AWS_SECRET_ACCESS_KEY"
 REGION_NAME = "us-east-1"
-
 
 """
 Data Ingestion related constant start with DATA_INGESTION VAR NAME
@@ -69,7 +66,6 @@ MODEL Evaluation related constants
 MODEL_EVALUATION_CHANGED_THRESHOLD_SCORE: float = 0.02
 MODEL_BUCKET_NAME = "vehicle-insurance2005"
 MODEL_PUSHER_S3_KEY = "model-registry"
-
 
 APP_HOST = "0.0.0.0"
 APP_PORT = 5000
